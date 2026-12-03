@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notification_title">#282E39</color>
+    <color name="notification_content">#282E39</color>
+    <string name="common_notification_action_1">@string/clean</string>
+    <string name="common_notification_action_2">@string/virus</string>
+    <string name="common_notification_action_3">@string/app</string>
+    <string name="common_notification_action_4">@string/battery</string>
+    <item type="drawable" name="notification_photos">@mipmap/ic_removejunk</item>
+    <item type="drawable" name="notification_files">@mipmap/ic_virus_push</item>
+    <item type="drawable" name="notification_videos">@mipmap/ic_appusag_push</item>
+    <item type="drawable" name="notification_recovered">@mipmap/ic_battery_push</item>
+    <item type="drawable" name="nlogo">@mipmap/ic_logo</item>
+</resources>

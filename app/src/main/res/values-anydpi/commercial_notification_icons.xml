@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="mipmap" name="ic_push_files">@mipmap/ic_removejunk</item>
+    <item type="mipmap" name="ic_push_photos">@mipmap/ic_virus_push</item>
+    <item type="mipmap" name="ic_push_videos">@mipmap/ic_appusag_push</item>
+    <item type="mipmap" name="ic_push_recoverd">@mipmap/ic_battery_push</item>
+</resources>

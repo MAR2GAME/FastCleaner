@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="title_color">#333333</color>
+    <color name="theme_color">#066AFF</color>
+    <color name="hint_color">#999999</color>
+
+    <color name="progress_bg">#CCE6FF</color>
+    <color name="progress_color">#066AFF</color>
+    <color name="medium_color">#EC751A</color>
+
+    <color name="main_caption">#FF707070</color>
+    <color name="feature_donut_1">#145DFF</color>
+    <color name="feature_donut_2">#F9872B</color>
+    <color name="feature_donut_3">#F9D32B</color>
+    <color name="feature_donut_4">#00BC7D</color>
+
+
+    <color name="feature_gauge_track">#FF145DFF</color>
+    <color name="feature_gauge_tick">#FF145DFF</color>
+    <color name="feature_gauge_needle">#145DFF</color>
+    <color name="feature_gauge_hub">#145DFF</color>
+    <color name="feature_gauge_accent">#FF145DFF</color>
+</resources>

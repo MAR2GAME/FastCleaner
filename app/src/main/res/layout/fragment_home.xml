@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <RelativeLayout
+        android:layout_marginTop="50dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:src="@mipmap/home_bg1"
+            android:layout_centerHorizontal="true"
+            android:layout_width="330dp"
+            android:layout_height="330dp">
+        </ImageView>
+        <com.fastcleaner.storagemanager.view.RingProgressBar
+            android:layout_centerInParent="true"
+            app:strokeWidth="25dp"
+            android:id="@+id/rotatingRingView"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            app:max="100"
+            app:progressColor="@color/progress_color"
+            app:rp_backgroundColor="@color/progress_bg"/>
+        <ImageView
+            android:src="@mipmap/home_bg3"
+            android:layout_centerInParent="true"
+            android:layout_width="170dp"
+            android:layout_height="170dp">
+        </ImageView>
+        <ImageView
+            android:id="@+id/iv_clean"
+            android:src="@mipmap/ic_clean"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="110dp"
+            android:layout_width="65dp"
+            android:layout_height="70dp">
+        </ImageView>
+        <TextView
+            android:id="@+id/tv_usagePercentage"
+            android:textColor="@color/theme_color"
+            android:layout_below="@id/iv_clean"
+            android:textSize="24sp"
+            android:layout_marginTop="5dp"
+            android:textStyle="bold"
+            android:layout_centerHorizontal="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        </TextView>
+        <TextView
+            android:id="@+id/tv_usagePercentage_hint"
+            android:textColor="@color/title_color"
+            android:layout_below="@id/tv_usagePercentage"
+            android:textSize="16sp"
+            android:text="@string/used"
+            android:layout_centerHorizontal="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+        </TextView>
+    </RelativeLayout>
+
+            <TextView
+                android:id="@+id/tv_memory_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="330dp"
+                android:text="@string/available_space"
+                android:layout_centerHorizontal="true"
+                android:textColor="#6F8CB3"
+                android:textSize="16sp" />
+            <TextView
+                android:id="@+id/tv_memory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:textStyle="bold"
+                android:layout_below="@id/tv_memory_hint"
+                android:layout_centerHorizontal="true"
+                android:textColor="@color/title_color"
+                android:textSize="20sp" />
+    <Button
+        android:id="@+id/bt_clean"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+       android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginRight="20dp"
+        android:layout_below="@id/tv_memory"
+        android:background="@drawable/btn_selector"
+        android:text="@string/remove_junk"
+        android:textAllCaps="false"
+        android:textColor="@color/text_seletor"
+        android:textSize="20sp"
+        android:textStyle="bold"/>
+    <LinearLayout
+        android:id="@+id/ll1"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_below="@id/bt_clean"
+        android:layout_width="match_parent"
+        android:layout_height="90dp">
+        <RelativeLayout
+            android:id="@+id/rl_virus"
+            android:layout_weight="2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dialog_shape">
+            <TextView
+                android:id="@+id/tv_virus"
+                android:text="@string/virus"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="20dp"
+                android:textColor="@color/title_color"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+            <TextView
+                android:text="@string/deep_scan"
+                android:layout_marginLeft="22dp"
+                android:layout_below="@id/tv_virus"
+                android:textColor="@color/hint_color"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+            <ImageView
+                android:layout_marginRight="20dp"
+                android:layout_centerVertical="true"
+                android:layout_alignParentRight="true"
+                android:src="@mipmap/ic_vrius"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+            </ImageView>
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rl_app_usage"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_marginLeft="10dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dialog_shape">
+            <ImageView
+                android:id="@+id/iv_appusage"
+                android:layout_centerHorizontal="true"
+                android:src="@mipmap/ic_appusage"
+                android:layout_marginTop="15dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+            </ImageView>
+            <TextView
+                android:text="@string/app_usage"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/iv_appusage"
+                android:textColor="@color/title_color"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+
+        </RelativeLayout>
+
+
+
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_below="@id/ll1"
+        android:layout_width="match_parent"
+        android:layout_height="90dp">
+        <RelativeLayout
+            android:id="@+id/rl_speed"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dialog_shape">
+
+            <ImageView
+                android:id="@+id/iv_speed"
+                android:layout_centerHorizontal="true"
+                android:src="@mipmap/ic_speed"
+                android:layout_marginTop="15dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+            </ImageView>
+            <TextView
+                android:text="@string/network_speed"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/iv_speed"
+                android:textColor="@color/title_color"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rl_scan"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_marginLeft="10dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dialog_shape">
+
+            <ImageView
+                android:id="@+id/iv_scan"
+                android:layout_centerHorizontal="true"
+                android:src="@mipmap/ic_nt_scan"
+                android:layout_marginTop="15dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+            </ImageView>
+            <TextView
+                android:text="@string/network_scan"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/iv_scan"
+                android:textColor="@color/title_color"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/rl_usage"
+            android:layout_weight="1"
+            android:layout_width="0dp"
+            android:layout_marginLeft="10dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/dialog_shape">
+
+            <ImageView
+                android:id="@+id/iv_usage"
+                android:layout_centerHorizontal="true"
+                android:src="@mipmap/ic_nt_usage"
+                android:layout_marginTop="15dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp">
+            </ImageView>
+            <TextView
+                android:text="@string/network_usage"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/iv_usage"
+                android:textColor="@color/title_color"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+            </TextView>
+        </RelativeLayout>
+    </LinearLayout>
+    
+
+
+    
+
+
+
+
+
+
+
+
+</RelativeLayout>

@@ -1,0 +1,704 @@
+{
+  "defaultPlatform": "ADMOB",
+  "activePlatforms": [],
+  "explorePlatforms": "ADMOB",
+  "exploreTime": 10000,
+  "priceMultiplier": 1,
+  "priceOffset": 0,
+  "showMaxTime": 10000,
+  "showMinTime": 500,
+  "isOpen": true,
+  "isRisk": false,
+  "showMod": "MODE_555",
+  "1HMax": 50,
+  "24HMax": 50,
+  "interval": 0,
+  "autoRate": {
+    "enable": false,
+    "targets": {
+      "OPEN": 0.2,
+      "INTER": 0.5,
+      "VIDEO": 0.3
+    }
+  },
+  "ad_units": {
+    "openPageAdv": {
+      "rate": 1,
+      "1HMax": 4,
+      "24HMax": 20,
+      "interval": 0,
+      "format": "OPEN",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "foreGroundAdv": {
+      "rate": 1,
+      "1HMax": 4,
+      "24HMax": 20,
+      "interval": 30,
+      "format": "OPEN",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "newGuideSkipAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "fileAccessCancelAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainJunkCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNetworkSpeedFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNotificationManageFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainProcessManageFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainBatteryInfoFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainSpeakerCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainVirusAntiFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainImageCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainVideoCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainAudioCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainScreenshotCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainApkCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainLargeFileCleanFinishAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainJunkCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNetworkScanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNetworkSpeedAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNetworkUsageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainAppUsageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainNotificationCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainProcessManageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainSpeakerCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainVirusAntiAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainBatteryInfoAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainImageCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainVideoCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainAudioCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainScreenshotCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainApkCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "mainLargeFileCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromJunkCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromNetworkScanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromNetworkSpeedAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromNetworkUsageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromAppUsageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromNotificationCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromProcessManageAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromSpeakerCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromVirusAntiAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromBatteryInfoAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromImageCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromVideoCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromAudioCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromScreenshotCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromApkCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromFileCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "uninstallOneAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "uninstallTwoAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    },
+    "returnFromLargeFileCleanAdv": {
+      "rate": 1,
+      "1HMax": 5,
+      "24HMax": 10,
+      "interval": 0,
+      "format": "INTER",
+      "fromRoutes": [
+        "*"
+      ],
+      "toRoutes": [
+        "*"
+      ]
+    }
+  },
+  "ad_banner": {},
+  "ad_native": {}
+}
