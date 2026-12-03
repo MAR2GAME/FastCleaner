@@ -26,3 +26,5 @@ local.properties
 /docs/configs/configs.zip
 /app/src/main/res/raw/common_config.json
 /app/src/main/res/raw/singular_config.json
+/app/src/main/res/raw/thinking_config.json
+/docs/configs/thinking_config.json
